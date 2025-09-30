@@ -1,0 +1,14 @@
+{
+  "name": "node_jenkins_test",
+  "version": "1.0.0",
+  "description": "checking jenkins to run test and check webapplication of nodejs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "vyomsingh",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
