@@ -18,3 +18,7 @@ describe('POST /sum',()=>{
     })
 })
 
+afterAll(() => {
+  app.close();  
+});
+
